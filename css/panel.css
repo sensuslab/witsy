@@ -1,13 +1,17 @@
 
 .panel {
-  
+
   margin: 0;
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--border-color);
-  border-radius: 0.5rem;
+  background: linear-gradient(135deg, rgba(30, 30, 40, 0.7), rgba(24, 24, 31, 0.8));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: var(--radius-lg);
   gap: 1rem;
+  box-shadow: var(--shadow-card);
 
   header, .panel-header {
     

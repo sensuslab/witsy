@@ -2,9 +2,9 @@
 .wizard {
 
   --wizard-width: 800px;
-  --wizard-step-normal-color: var(--color-outline);
-  --wizard-step-active-color: var(--text-color);
-  --wizard-step-completed-color: var(--color-success);
+  --wizard-step-normal-color: rgba(167, 139, 250, 0.3);
+  --wizard-step-active-color: var(--color-primary);
+  --wizard-step-completed-color: var(--color-secondary);
 
   margin: 0 auto;
   display: flex;

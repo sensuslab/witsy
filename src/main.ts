@@ -160,8 +160,8 @@ app.whenReady().then(async () => {
   if (process.platform === 'darwin' && !process.env.DEBUG && !process.env.TEST && !app.isInApplicationsFolder()) {
     dialog.showMessageBox({
       type: 'error',
-      message: 'You need to run Witsy from the Applications folder. Move the app icon there and try again.',
-      detail: 'If you already moved the app icon there, make sure you run Witsy from the Applications folder.',
+      message: 'You need to run ObsidianChat from the Applications folder. Move the app icon there and try again.',
+      detail: 'If you already moved the app icon there, make sure you run ObsidianChat from the Applications folder.',
       buttons: ['OK'],
     });
     quitApp();
