@@ -5,8 +5,10 @@
 
 .messages.conversation .message .body {
   max-width: 66%;
-  border-radius: 12px;
+  border-radius: var(--radius-lg);
   padding: 0px 16px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .messages.conversation .message .body:has(.edit-container) {
@@ -24,13 +26,17 @@
 }
 
 .messages.conversation .message.user .body {
-  background-color: #D8F1FF;
-  color: black;
+  background: linear-gradient(135deg, rgba(90, 169, 255, 0.2), rgba(0, 237, 217, 0.15));
+  border: 1px solid rgba(90, 169, 255, 0.3);
+  color: var(--text-color);
+  box-shadow: var(--shadow-card);
 }
 
 .messages.conversation .message.assistant .body {
-  background-color: transparent;
-  color: black;
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.15), rgba(74, 158, 255, 0.1));
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  color: var(--text-color);
+  box-shadow: var(--shadow-card);
 }
 
 .messages.conversation .message .body .toggle-reasoning {

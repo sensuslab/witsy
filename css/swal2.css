@@ -5,17 +5,14 @@ div:where(.swal2-container) {
 
 div:where(.swal2-container) div:where(.swal2-popup) {
   padding-bottom: 0px;
-  background-color: var(--background-color);
-  border-radius: 2rem;
+  background: linear-gradient(135deg, rgba(30, 30, 40, 0.95), rgba(24, 24, 31, 0.98));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  border-radius: var(--radius-2xl);
   min-width: 16rem;
   max-width: 20rem;
-  box-shadow: 
-    0 1px  1px  1px  rgba(0,0,0,0.06), 
-    0 2px  2px  2px  rgba(0,0,0,0.06), 
-    0 4px  4px  4px  rgba(0,0,0,0.06), 
-    0 8px  8px  8px  rgba(0,0,0,0.06), 
-    0 16px 16px 16px rgba(0,0,0,0.06),
-    0 24px 24px 24px rgba(0,0,0,0.06);
+  box-shadow: var(--shadow-overlay);
 }
 
 div:where(.swal2-container) div:where(.swal2-popup):has(.swal2-input:not([style*="display: none;"])),
@@ -30,12 +27,14 @@ div:where(.swal2-container) div:where(.swal2-popup.x-large) {
 }
 
 div:where(.swal2-container).swal2-backdrop-show, div:where(.swal2-container).swal2-noanimation {
-  background-color: color-mix(in srgb, #bbb, transparent 30%);
+  background-color: rgba(167, 139, 250, 0.15);
 }
 
 @media (prefers-color-scheme: dark) {
   div:where(.swal2-container).swal2-backdrop-show, div:where(.swal2-container).swal2-noanimation {
-    background-color: color-mix(in srgb, #444, transparent 30%);
+    background-color: rgba(10, 10, 15, 0.85);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
   }
 }
 
